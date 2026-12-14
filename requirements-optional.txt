@@ -1,0 +1,5 @@
+# Optional enhancements (not required to run BlackExplorer)
+# - pillow: thumbnail previews for .jpg/.webp/.bmp
+# - pywin32: Shift+Right-Click native Windows Explorer context menus
+pillow>=10.0.0
+pywin32>=306
