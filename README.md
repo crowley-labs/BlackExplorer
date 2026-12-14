@@ -67,3 +67,5 @@ BlackExplorer/
 ## License
 
 [MIT](LICENSE)
+
+*Developed with AI assistance and tested on Windows 11.*
