@@ -101,7 +101,7 @@ class AppSettings:
     last_folder: str = ""
     view_mode: str = "details"  # details, list, tiles, small_icons, medium_icons, large_icons, extra_large_icons
     show_sidebar: bool = True
-    show_preview: bool = True
+    show_preview: bool = False
     show_filter_bar: bool = True
     show_command_bar: bool = True
     enable_disk_lens: bool = True
